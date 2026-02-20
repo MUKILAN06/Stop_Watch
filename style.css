@@ -1,0 +1,160 @@
+body {
+    background-color: #0f172a;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#button {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 3rem;
+    border-radius: 2rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+h1:first-child {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.25rem;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+#time {
+    font-variant-numeric: tabular-nums;
+    font-size: 5rem;
+    font-weight: 700;
+    margin: 1.5rem 0 3rem;
+    color: #fff;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.controls {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+button {
+    background-color: #334155;
+    color: #f8fafc;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 0.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    flex: 1;
+}
+
+button:hover {
+    background-color: #475569;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:first-child {
+    background-color: #3b82f6;
+}
+
+button:first-child:hover {
+    background-color: #2563eb;
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+}
+
+button:nth-child(2) {
+    background-color: #10b981;
+}
+
+button:nth-child(2):hover {
+    background-color: #059669;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+}
+
+button:nth-child(3) {
+    background-color: #ef4444;
+}
+
+button:nth-child(3):hover {
+    background-color: #dc2626;
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+}
+
+#laps {
+    margin-top: 2rem;
+    max-height: 250px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+#laps::-webkit-scrollbar {
+    width: 4px;
+}
+
+#laps::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 2px;
+}
+
+.lap-header,
+.lap-item {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr;
+    padding: 0.75rem 0;
+    text-align: right;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.lap-header {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    color: #94a3b8;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    font-weight: 700;
+}
+
+.lap-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: #f8fafc;
+    font-variant-numeric: tabular-nums;
+}
+
+.lap-header span:first-child,
+.lap-item span:first-child {
+    text-align: left;
+}
+
+.lap-item span:first-child {
+    color: #94a3b8;
+}
+
+.lap-item span:nth-child(2) {
+    color: #3b82f6;
+    /* Highlight the split time */
+}
+
+button:last-child {
+    background-color: transparent;
+    border: 1px solid #475569;
+}
+
+button:last-child:hover {
+    background-color: #1e293b;
+    border-color: #94a3b8;
+}
